@@ -105,10 +105,7 @@
     document.getElementById('contactForm').addEventListener('submit', function(e) {
       e.preventDefault();
       const companyEmail = 'istvanmisak183@gmail.com';
-      if (!companyEmail || companyEmail === 'IDE_IRD_A_CEGES_EMAIL_CIMET') {
-        alert('A kapcsolatfelvételi űrlap beállításához előbb add meg a céges e-mail-címet a weboldal kódjában.');
-        return;
-      }
+    
       const d = new FormData(this);
       const subject = encodeURIComponent('Ajánlatkérés – New-Prof Kft. weboldal');
       const body = encodeURIComponent(`Név: ${d.get('name')}\nE-mail: ${d.get('email')}\nTelefon: ${d.get('phone')}\n\nÜzenet:\n${d.get('message')}`);
