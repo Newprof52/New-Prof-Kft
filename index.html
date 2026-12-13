@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="New-Prof Kft. – generálkivitelezés, építési és felújítási munkák.">
+  <meta name="theme-color" content="#f5f6f7">
+  <title>New-Prof Kft. | Generálkivitelezés</title>
+  <style>
+    :root{--ink:#20262d;--muted:#66717c;--line:#e4e8eb;--paper:#fff;--soft:#f4f6f7;--accent:#a9b4bd;--dark:#20262d;--max:1160px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .topline{height:5px;background:var(--dark)} header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-size:21px;font-weight:850;letter-spacing:-.7px}.brand span{display:block;font-size:10px;letter-spacing:2.4px;color:var(--muted);font-weight:650;margin-top:-3px}
+    nav{display:flex;gap:30px;align-items:center;font-size:14px;font-weight:650;color:#4d5862}nav a:hover{color:#111}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--dark);color:white;padding:13px 20px;border-radius:4px;font-size:14px;font-weight:700;transition:.2s}
+    .nav-cta:hover,.btn:hover{background:#424c56;transform:translateY(-1px)}
+    .hero{background:linear-gradient(110deg,rgba(23,29,35,.88),rgba(23,29,35,.55)),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85');background-color:#68727b;background-size:cover;background-position:center;min-height:590px;display:flex;align-items:center;color:#fff}
+    .hero-inner{padding:90px 0;max-width:760px}.eyebrow{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;font-weight:800;color:#d4dbe0}
+    h1{font-size:clamp(42px,6vw,72px);line-height:1.04;letter-spacing:-2.8px;margin:20px 0 24px;font-weight:800}
+    .hero p{font-size:18px;line-height:1.7;color:#e3e7ea;max-width:620px;margin:0 0 32px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn.light{background:#fff;color:var(--ink)}.btn.outline{border:1px solid #ffffff80;background:transparent}.btn.outline:hover{background:#ffffff18}
+    section{padding:94px 0}.section-head{max-width:680px;margin-bottom:44px}.kicker{color:#7b8791;font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:800}
+    h2{font-size:clamp(32px,4vw,46px);line-height:1.12;letter-spacing:-1.5px;margin:12px 0 16px}.lead{color:var(--muted);font-size:17px;margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about-panel{background:var(--soft);padding:44px;border-left:4px solid #aeb8c0}
+    .about-panel strong{font-size:21px;line-height:1.4}.about-panel p{color:var(--muted);margin-bottom:0}
+    .services{background:var(--soft)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);padding:30px;min-height:225px}
+    .number{font-size:12px;color:#8a959e;letter-spacing:1.5px;font-weight:800}.card h3{font-size:20px;margin:22px 0 10px}.card p{color:var(--muted);font-size:14px;margin:0}
+    .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}.why-item{border-top:1px solid var(--line);padding-top:22px}.why-item h3{font-size:18px;margin:0 0 8px}.why-item p{color:var(--muted);margin:0;font-size:14px}
+    .banner{background:#252c33;color:white;padding:62px 0}.banner-inner{display:flex;justify-content:space-between;align-items:center;gap:30px}.banner h2{font-size:clamp(27px,3vw,38px);margin:0 0 8px}.banner p{color:#c6cdd2;margin:0}
+    .contact{background:var(--soft)}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px}.contact-list{margin-top:30px;display:grid;gap:18px}.contact-list div{border-bottom:1px solid var(--line);padding-bottom:14px}.contact-list small{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:1.3px;font-weight:750}.contact-list strong{font-size:17px}
+    form{background:white;border:1px solid var(--line);padding:30px;display:grid;gap:16px}label{font-size:13px;font-weight:700}input,textarea{width:100%;margin-top:6px;border:1px solid #d9dfe3;border-radius:3px;padding:13px;font:inherit;background:#fff}textarea{min-height:125px;resize:vertical}button{border:0;cursor:pointer;font:inherit}.hint{font-size:12px;color:var(--muted);margin:0}
+    footer{background:#1d242a;color:#c5cbd0;padding:28px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:800px){nav{display:none}.about-grid,.contact-grid{grid-template-columns:1fr;gap:35px}.cards{grid-template-columns:1fr 1fr}.why-grid{grid-template-columns:1fr}.banner-inner{align-items:flex-start;flex-direction:column}.hero{min-height:540px}}
+    @media(max-width:520px){.wrap{width:min(var(--max),calc(100% - 32px))}.nav{height:68px}.brand{font-size:19px}.nav-cta{padding:10px 12px;font-size:12px}.cards{grid-template-columns:1fr}section{padding:70px 0}.about-panel{padding:28px}.hero-inner{padding:70px 0}h1{letter-spacing:-1.8px}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#kezdolap">NEW-PROF KFT.<span>GENERÁLKIVITELEZÉS</span></a>
+      <nav aria-label="Fő navigáció"><a href="#rolunk">Rólunk</a><a href="#szolgaltatasok">Szolgáltatások</a><a href="#miert">Miért minket?</a><a href="#kapcsolat">Kapcsolat</a></nav>
+      <a class="nav-cta" href="#kapcsolat">Ajánlatot kérek</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="kezdolap">
+      <div class="wrap"><div class="hero-inner">
+        <div class="eyebrow">Tervezéstől a megvalósításig</div>
+        <h1>Építünk.<br>Megvalósítunk.<br>Értéket teremtünk.</h1>
+        <p>A New-Prof Kft. generálkivitelezési szemlélettel segít abban, hogy elképzeléseiből átgondolt, minőségi kivitelezésű építési projekt szülessen.</p>
+        <div class="hero-actions"><a class="btn light" href="#kapcsolat">Kapcsolatfelvétel</a><a class="btn outline" href="#szolgaltatasok">Szolgáltatásaink</a></div>
+      </div></div>
+    </section>
+
+    <section id="rolunk"><div class="wrap about-grid">
+      <div class="section-head"><div class="kicker">Bemutatkozás</div><h2>Megbízható partner az építkezés minden szakaszában.</h2><p class="lead">Egy építési projekt sok döntésből és összehangolt feladatból áll. A célunk, hogy a folyamat átlátható, szervezett és az ügyfél igényeihez igazodó legyen.</p></div>
+      <div class="about-panel"><strong>New-Prof Kft. – generálkivitelezés, átgondolt megoldásokkal.</strong><p>Az együttműködés során kiemelt figyelmet fordítunk a pontos egyeztetésre, a munkafolyamatok összehangolására és a részletekre. Vegye fel velünk a kapcsolatot, és beszéljük át elképzeléseit!</p></div>
+    </div></section>
+
+    <section class="services" id="szolgaltatasok"><div class="wrap">
+      <div class="section-head"><div class="kicker">Amiben segítünk</div><h2>Szolgáltatásaink</h2><p class="lead">A projekt igényeihez igazodó kivitelezési megoldások, egyeztetéstől a megvalósításig.</p></div>
+      <div class="cards">
+        <article class="card"><div class="number">01 / KIVITELEZÉS</div><h3>Generálkivitelezés</h3><p>Építési feladatok és szakági munkák összehangolása, a projekt egészének szem előtt tartásával.</p></article>
+        <article class="card"><div class="number">02 / FELÚJÍTÁS</div><h3>Felújítási munkák</h3><p>Meglévő ingatlanok korszerűsítéséhez és megújításához kapcsolódó kivitelezési feladatok.</p></article>
+        <article class="card"><div class="number">03 / SZERVEZÉS</div><h3>Projektkoordináció</h3><p>Ütemezés, egyeztetés és a kivitelezési folyamatok összehangolása a megbeszélt keretek szerint.</p></article>
+      </div>
+    </div></section>
+
+    <section id="miert"><div class="wrap">
+      <div class="section-head"><div class="kicker">Együttműködés</div><h2>Átlátható folyamat. Közös cél.</h2></div>
+      <div class="why-grid">
+        <div class="why-item"><h3>Figyelmes egyeztetés</h3><p>Az igények és a projekt részleteinek átbeszélése a munka megkezdése előtt.</p></div>
+        <div class="why-item"><h3>Összehangolt kivitelezés</h3><p>A feladatok és munkafolyamatok szervezett kezelése.</p></div>
+        <div class="why-item"><h3>Ügyfélközpontú hozzáállás</h3><p>Folyamatos kommunikáció és a megbeszélt szempontok követése.</p></div>
+      </div>
+    </div></section>
+
+    <div class="banner"><div class="wrap banner-inner"><div><h2>Építési terve van?</h2><p>Vegye fel velünk a kapcsolatot, és egyeztessünk a lehetőségekről.</p></div><a class="btn light" href="#kapcsolat">Beszéljünk a projektről</a></div></div>
+
+    <section class="contact" id="kapcsolat"><div class="wrap contact-grid">
+      <div><div class="kicker">Kapcsolat</div><h2>Kérjen ajánlatot!</h2><p class="lead">Írja meg röviden, milyen munkában gondolkodik. Hamarosan felvehetjük Önnel a kapcsolatot.</p>
+        <div class="contact-list">
+          <div><small>Cégnév</small><strong>New-Prof Kft.</strong></div>
+          <div><small>Telefon</small><strong>+36 70 403 2997</strong></div>
+          <div><small>E-mail</small><strong>istvanmisak183@gmail.com</strong></div>
+          <div><small>Székhely / működési terület</small><strong>[Magyarország]</strong></div>
+        </div>
+      </div>
+      <form id="contactForm">
+        <div><label for="name">Név</label><input id="name" name="name" required placeholder="Az Ön neve"></div>
+        <div><label for="email">E-mail-cím</label><input id="email" name="email" type="email" required placeholder="nev@email.hu"></div>
+        <div><label for="phone">Telefonszám (nem kötelező)</label><input id="phone" name="phone" type="tel" placeholder="+36 ..."></div>
+        <div><label for="message">Miben segíthetünk?</label><textarea id="message" name="message" required placeholder="Pár mondat a tervezett munkáról..."></textarea></div>
+        <button class="btn" type="submit">Üzenet előkészítése</button>
+        <p class="hint">A gomb az e-mail-küldő alkalmazásban készíti elő az üzenetet. A működéshez állítsa be a céges e-mail-címet a kódban.</p>
+      </form>
+    </div></section>
+  </main>
+  <footer><div class="wrap foot"><span>© <span id="year"></span> New-Prof Kft. Minden jog fenntartva.</span><span>Generálkivitelezés</span></div></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const companyEmail = 'istvanmisak183@gmail.com';
+      if (!companyEmail || companyEmail === 'IDE_IRD_A_CEGES_EMAIL_CIMET') {
+        alert('A kapcsolatfelvételi űrlap beállításához előbb add meg a céges e-mail-címet a weboldal kódjában.');
+        return;
+      }
+      const d = new FormData(this);
+      const subject = encodeURIComponent('Ajánlatkérés – New-Prof Kft. weboldal');
+      const body = encodeURIComponent(`Név: ${d.get('name')}\nE-mail: ${d.get('email')}\nTelefon: ${d.get('phone')}\n\nÜzenet:\n${d.get('message')}`);
+      window.location.href = `mailto:${companyEmail}?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
